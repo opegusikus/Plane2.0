@@ -24,3 +24,7 @@ python Plane2.0.py
 * A - スピードダウン
 * W - 機首を上げる
 * S - 機首を下げる
+
+**スクリーンショット**
+
+<img width="621" height="662" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/50a9ae63-66d1-4355-981d-4cb3c61cecdf" />
